@@ -3,15 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Icons from my older portfolio -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <link rel="stylesheet" href="styles.css">
-    <title>About Me</title>
+    <title>About Me - Damani Ward</title>
 </head>
 <body>
     <header>
         <h1>About Me</h1>
+        <p>Student, developer, and creator</p>
     </header>
     <nav>
-         <ul>
+        <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="projects.html">Projects</a></li>
@@ -19,16 +23,77 @@
         </ul>
     </nav>
     <main>
+        <section class="intro">
+            <img src="images/damani.jpg" alt="Damani Ward smiling, wearing a light blue hoodie" class="headshot">
+            <div>
+                <h2>Bio</h2>
+                <p>I'm Damani Ward, a Full-Stack Web Development student at Arizona State University. I work full time at Amazon as a Data Analyst, and I'm building toward a career in software development.</p>
+                <p>I've loved anything to do with computers for as long as I can remember, and coding is how I turn that into things other people can use.</p>
+            </div>
+        </section>
+
         <section>
-            <h2>Bio</h2>
             <h2>Education</h2>
-            <h2>Background</h2>
+            <div class="card-row">
+                <section class="card">
+                    <h3>Arizona State University</h3>
+                    <p>B.S. in Graphic Information Technology (Full-Stack Web Development), 2030.</p>
+                    <p>Recent coursework: GIT 215 (Web Design), IFT 200 (Databases).</p>
+                </section>
+                <section class="card">
+                    <h3>Norco College</h3>
+                    <p>Coursework in Video Game Development with a focus on programming.</p>
+                    <p>Built my foundation in programming and game design, which I still use in my game projects.</p>
+                </section>
+                <section class="card">
+                    <h3>Global Career Accelerator - Web Development</h3>
+                    <p>ASU program with real brand projects for Intel, charity: water, NASA, and L'Or&eacute;al.</p>
+                    <p>Learned: HTML, CSS, Flexbox, Bootstrap, CSS transitions, accessible forms, JavaScript, APIs, and building an AI chatbot with OpenAI.</p>
+                </section>
+            </div>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            <div class="card-row">
+                <section class="card">
+                    <h3>Amazon - Data Analyst</h3>
+                    <p>I work in Amazon Transportation, where I find ways to reduce the cost of Amazon deliveries while keeping customers satisfied.</p>
+                </section>
+                <section class="card">
+                    <h3>DeadGambit - YouTube &amp; Twitch</h3>
+                    <p>Creator. I record, edit, and stream gaming content and manage multistreaming and video production.</p>
+                </section>
+            </div>
+        </section>
+
+        <section>
             <h2>Technical Skills</h2>
+            <ul class="skills">
+                <li><i class="devicon-html5-plain" aria-hidden="true"></i><span>HTML</span></li>
+                <li><i class="devicon-css3-plain" aria-hidden="true"></i><span>CSS</span></li>
+                <li><i class="devicon-javascript-plain" aria-hidden="true"></i><span>JavaScript</span></li>
+                <li><i class="devicon-python-plain" aria-hidden="true"></i><span>Python</span></li>
+                <li><i class="devicon-csharp-plain" aria-hidden="true"></i><span>C#</span></li>
+                <li><i class="fab fa-aws" aria-hidden="true"></i><span>AWS</span></li>
+                <li><i class="devicon-unity-plain" aria-hidden="true"></i><span>Unity</span></li>
+                <li><i class="fas fa-cube" aria-hidden="true"></i><span>Roblox Studio</span></li>
+                <li><i class="fab fa-github" aria-hidden="true"></i><span>Git &amp; GitHub</span></li>
+                <li><i class="devicon-premierepro-plain" aria-hidden="true"></i><span>Premiere Pro</span></li>
+                <li><i class="fas fa-film" aria-hidden="true"></i><span>DaVinci Resolve</span></li>
+                <li><i class="fas fa-video" aria-hidden="true"></i><span>OBS</span></li>
+            </ul>
+        </section>
+
+        <section>
             <h2>Interests</h2>
+            <p>Gaming, building custom PCs and mechanical keyboards, hiking, writing, and making videos.</p>
         </section>
     </main>
     <footer>
-        <p>Built by Damani Ward</p>
+        <p>&copy; 2026 Damani Ward</p>
+        <p class="training">My web development foundation comes from ASU's Global Career Accelerator (Web Development track), where I learned HTML, CSS, Bootstrap, accessible forms, JavaScript, APIs, and AI chatbots through projects with Intel, charity: water, NASA, and L'Or&eacute;al.</p>
+        <p class="ai-statement">AI Use Statement: AI (Claude) was used to help draft the written content for this site</p>
     </footer>
 </body>
 </html>

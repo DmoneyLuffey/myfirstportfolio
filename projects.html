@@ -3,15 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Icons from my older portfolio -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <link rel="stylesheet" href="styles.css">
-    <title>Document</title>
+    <title>Projects - Damani Ward</title>
 </head>
 <body>
     <header>
         <h1>Projects</h1>
+        <p>Sites and apps I've built while learning web development</p>
     </header>
     <nav>
-         <ul>
+        <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="projects.html">Projects</a></li>
@@ -20,11 +24,75 @@
     </nav>
     <main>
         <section>
-            <h2>Insert Name Here</h2>
+            <h2>Featured Projects</h2>
+            <div class="card-row">
+                <section class="card">
+                    <h3>Indie Film Collective</h3>
+                    <p>A multi-page site for a community of independent filmmakers, with screenings, workshops, and collaboration pages.</p>
+                    <p class="built-with">Built with: HTML, CSS</p>
+                    <a href="https://dmoneyluffey.github.io/5-Build/">Visit the Indie Film Collective site</a>
+                </section>
+                <section class="card">
+                    <h3>Keyboard Sound and Mod Guide</h3>
+                    <p>A responsive guide to mechanical keyboard switches, case ping fixes, and keycap materials, based on my own builds.</p>
+                    <p class="built-with">Built with: HTML, CSS</p>
+                    <a href="https://dmoneyluffey.github.io/Ward-4-build/">Read the Keyboard Mod Guide</a>
+                </section>
+                <section class="card">
+                    <h3>charity: water - Water Fall</h3>
+                    <p>A browser game made to promote charity: water's mission of clean water access.</p>
+                    <p class="built-with">Built with: HTML, CSS, JavaScript</p>
+                    <a href="https://dmoneyluffey.github.io/charitywater-game-water-fall/">Play Water Fall</a>
+                </section>
+                <section class="card">
+                    <h3>NASA Space Explorer</h3>
+                    <p>Pulls images and facts from NASA's public API so visitors can browse space discoveries by date.</p>
+                    <p class="built-with">Built with: HTML, CSS, JavaScript, NASA API</p>
+                    <a href="https://dmoneyluffey.github.io/07-nasa-space-explorer/">Explore the NASA Space Explorer</a>
+                </section>
+                <section class="card">
+                    <h3>L'Or&eacute;al Routine Builder</h3>
+                    <p>Lets users pick products and get a personalized beauty routine.</p>
+                    <p class="built-with">Built with: HTML, CSS, JavaScript</p>
+                    <a href="https://dmoneyluffey.github.io/09-prj-loreal-routine-builder/">Try the Routine Builder</a>
+                </section>
+                <section class="card">
+                    <h3>Copper City Makerspace</h3>
+                    <p>A multi-page site for a local makerspace with workshops, memberships, and an about page.</p>
+                    <p class="built-with">Built with: HTML, CSS</p>
+                    <a href="https://dmoneyluffey.github.io/5-Code-Along/">Visit the Copper City Makerspace site</a>
+                </section>
+            </div>
+        </section>
+
+        <section>
+            <h2>In Progress</h2>
+            <div class="card-row">
+                <section class="card">
+                    <h3>Project Relay</h3>
+                    <p>A protected handoff service for online marketplace sales, built with a friend. Buyers paste a listing link and pay through Relay, and the money is held until pickup, delivery, and buyer confirmation are verified.</p>
+                    <p class="built-with">Built with: [languages / tools]. My role: [what you build on it].</p>
+                    <a href="https://project-relay.pages.dev">Preview the Project Relay homepage (login coming soon)</a>
+                </section>
+                <section class="card">
+                    <h3>AWS Cost Hygiene Guard</h3>
+                    <p>A serverless tool using AWS Lambda and EventBridge that scans an AWS account for waste and sends a report.</p>
+                    <p class="built-with">Built with: AWS Lambda, EventBridge, Python</p>
+                    <a href="https://github.com/DmoneyLuffey/aws-cost-hygiene-guard">View the AWS Cost Hygiene Guard code on GitHub</a>
+                </section>
+                <section class="card">
+                    <h3>Shattered: Reality</h3>
+                    <p>A story-driven boss-fighting adventure on Roblox with fast-paced, skill-based combat and unlockable heroes. I also build game projects in Unity with C#.</p>
+                    <p class="built-with">Built with: Roblox Studio, Luau, Unity, C#</p>
+                    <a href="https://www.roblox.com/games/105778504674701/Shattered-Reality">Play Shattered: Reality on Roblox</a>
+                </section>
+            </div>
         </section>
     </main>
     <footer>
-        <p>Built by Damani Ward</p>
+        <p>&copy; 2026 Damani Ward</p>
+        <p class="training">My web development foundation comes from ASU's Global Career Accelerator (Web Development track), where I learned HTML, CSS, Bootstrap, accessible forms, JavaScript, APIs, and AI chatbots through projects with Intel, charity: water, NASA, and L'Or&eacute;al.</p>
+        <p class="ai-statement">AI Use Statement: AI (Claude) was used to help draft the written content for this site</p>
     </footer>
 </body>
 </html>
